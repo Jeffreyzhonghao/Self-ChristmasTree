@@ -8,6 +8,8 @@
 
 > **非官方改版声明**：本项目为个人二次创作，与 MochiServe Studio（[xjsbx8/mochi-tree](https://github.com/xjsbx8/mochi-tree)）、[csz888zsc/mochi-tree-chicken](https://github.com/csz888zsc/mochi-tree-chicken) 及其作者**均无隶属、合作或背书关系**。上游版权与出处见 [CREDITS.md](CREDITS.md)，许可文本见 [LICENSE](LICENSE)。
 
+**在线体验**：<https://jeffreyzhonghao.github.io/Self-ChristmasTree/>（GitHub Pages，点右上角人像图标上传自己的照片；照片只在本地处理，不会上传）
+
 ![预览](docs/preview-photo.png)
 
 ---
