@@ -1,0 +1,14 @@
+# 本地/系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 生成与临时文件
+*.zip
+*.log
+_tmp/
+__pycache__/
+*.pyc
+
+# 便携工具（可选，不入库）
+tools/git/
